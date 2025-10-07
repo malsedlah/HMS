@@ -1,3 +1,94 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A stunning view of a luxury resort pool and lounge area at dusk.",
+      "imageUrl": "https://picsum.photos/seed/hero/1920/1080",
+      "imageHint": "luxury resort"
+    },
+    {
+      "id": "digital-checkin-feature",
+      "description": "A modern hotel reception with a guest scanning a QR code on their phone.",
+      "imageUrl": "https://images.unsplash.com/photo-1553369728-15ec6971afaf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxob3RlbCUyMHJlY2VwdGlvbnxlbnwwfHx8fDE3NTk3NTk2NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hotel reception"
+    },
+    {
+      "id": "events-booking-feature",
+      "description": "An elegant conference room setup for a corporate event.",
+      "imageUrl": "https://picsum.photos/seed/events/600/400",
+      "imageHint": "conference room"
+    },
+    {
+      "id": "guest-db-feature",
+      "description": "A smiling hotel concierge assisting a guest.",
+      "imageUrl": "https://picsum.photos/seed/guestdb/600/400",
+      "imageHint": "guest smiling"
+    },
+    {
+      "id": "analytics-feature",
+      "description": "A tablet displaying a dashboard with colorful charts and graphs.",
+      "imageUrl": "https://picsum.photos/seed/analytics/600/400",
+      "imageHint": "dashboard analytics"
+    },
+    {
+      "id": "booking-engine-feature",
+      "description": "A person using a laptop to book a hotel room on a sleek website.",
+      "imageUrl": "https://picsum.photos/seed/booking/600/400",
+      "imageHint": "laptop hotel booking"
+    },
+    {
+      "id": "staff-scheduling-feature",
+      "description": "A diverse group of hotel staff members posing for a photo.",
+      "imageUrl": "https://picsum.photos/seed/staff/600/400",
+      "imageHint": "hotel staff"
+    },
+    {
+      "id": "testimonial-avatar-1",
+      "description": "A professional portrait of a woman in her 40s.",
+      "imageUrl": "https://images.unsplash.com/photo-1609505848912-b7c3b8b4beda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc1OTcxODAxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "case-study-main",
+      "description": "The grand and welcoming lobby of the Golden Swan Resort & Spa.",
+      "imageUrl": "https://picsum.photos/seed/casestudy/800/600",
+      "imageHint": "resort lobby"
+    },
+    {
+      "id": "front-office-solution",
+      "description": "A bustling but efficient hotel front desk with happy guests.",
+      "imageUrl": "https://picsum.photos/seed/frontoffice/600/400",
+      "imageHint": "hotel front desk"
+    },
+    {
+      "id": "events-mice-solution",
+      "description": "A large, beautifully decorated banquet hall ready for a wedding reception.",
+      "imageUrl": "https://images.unsplash.com/photo-1549895058-36748fa6c6a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxiYW5xdWV0JTIwaGFsbHxlbnwwfHx8fDE3NTk3Mzk3MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "banquet hall"
+    },
+    {
+      "id": "housekeeping-solution",
+      "description": "A pristine and well-appointed hotel room with a made bed.",
+      "imageUrl": "https://picsum.photos/seed/housekeeping/600/400",
+      "imageHint": "hotel room clean"
+    },
+    {
+      "id": "fandb-spa-solution",
+      "description": "A tranquil spa setting with massage tables and soft lighting.",
+      "imageUrl": "https://images.unsplash.com/photo-1591343395082-e120087004b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzcGElMjBtYXNzYWdlfGVufDB8fHx8MTc1OTcwODAwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spa massage"
+    },
+    {
+      "id": "management-solution",
+      "description": "A group of executives in a modern meeting room reviewing charts.",
+      "imageUrl": "https://images.unsplash.com/photo-1688380692117-63178554d76d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxidXNpbmVzcyUyMG1lZXRpbmd8ZW58MHx8fHwxNzU5NzY0MTQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business meeting"
+    },
+    {
+      "id": "one-pager-download",
+      "description": "A stylized image of a document or PDF icon for the one-pager download.",
+      "imageUrl": "https://images.unsplash.com/photo-1748801583967-3038967d7279?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkb2N1bWVudCUyMGljb258ZW58MHx8fHwxNzU5Nzc2OTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "document icon"
+    }
+  ]
 }
